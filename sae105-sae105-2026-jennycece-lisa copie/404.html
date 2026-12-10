@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page introuvable — Marque-Page</title>
+    <meta name="description" content="Cette page n’existe pas sur le site de la librairie Marque-Page.">
+
+    <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/script.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/logo.svg" alt="" width="24" height="24">
+        Marque-Page
+      </a>
+
+      <button class="bouton-icone" type="button" popovertarget="menu">
+        <img src="assets/icons/menu.svg" alt="Menu" width="24" height="24">
+      </button>
+
+      <nav class="menu" id="menu" popover aria-label="Menu principal">
+        <div class="menu__haut">
+          <a class="logo" href="index.html">
+            <img src="assets/icons/logo-clair.svg" alt="" width="24" height="24">
+            Marque-Page
+          </a>
+          <button class="bouton-icone" type="button" popovertarget="menu" popovertargetaction="hide" autofocus>
+            <img src="assets/icons/fermer-clair.svg" alt="Fermer le menu" width="24" height="24">
+          </button>
+        </div>
+        <ul class="menu__liste">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="rencontres.html">Les rencontres</a></li>
+          <li><a href="la-librairie.html">La librairie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="contenu">
+        <div class="bloc bloc--serre">
+          <p><strong class="etiquette">Erreur 404</strong></p>
+          <h1>Cette page n’est pas sur nos étagères.</h1>
+          <p class="chapo">La page que vous cherchez a changé d’adresse ou n’existe plus. Cherchez ce qu’il vous faut, ou repartez de l’accueil.</p>
+        </div>
+
+        <form class="formulaire" action="https://duckduckgo.com/">
+          <p class="champ champ--recherche">
+            <label for="recherche">Rechercher sur le site</label>
+            <input id="recherche" name="q" type="search">
+          </p>
+          <p class="ligne">
+            <button class="btn" type="submit">
+              Rechercher
+              <img src="assets/icons/recherche-clair.svg" alt="" width="24" height="24">
+            </button>
+          </p>
+        </form>
+
+        <section class="bloc bloc--serre">
+          <h2 class="h3">Ou repartez d’ici</h2>
+          <ul class="liens-utiles">
+            <li><a href="rencontres.html">Les rencontres <img src="assets/icons/fleche.svg" alt="" width="24" height="24"></a></li>
+            <li><a href="la-librairie.html">La librairie <img src="assets/icons/fleche.svg" alt="" width="24" height="24"></a></li>
+            <li><a href="contact.html">Contact <img src="assets/icons/fleche.svg" alt="" width="24" height="24"></a></li>
+          </ul>
+        </section>
+
+        <p class="ligne">
+
+          <a class="btn btn--secondaire" href="index.html">
+            Retour à l’accueil
+            <img src="assets/icons/fleche.svg" alt="" width="24" height="24">
+          </a>
+
+        </p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/logo-clair.svg" alt="" width="24" height="24">
+        Marque-Page
+      </a>
+      <div class="site-footer__adresse">
+        <p><strong>Librairie indépendante et café</strong></p>
+        <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+        <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+      </div>
+      <ul class="site-footer__contact">
+        <li>
+          <img src="assets/icons/courriel-clair.svg" alt="Courriel :" width="20" height="20">
+          <a href="mailto:lire@librairie-marquepage.fr">lire@librairie-marquepage.fr</a>
+        </li>
+        <li>
+          <img src="assets/icons/telephone-clair.svg" alt="Téléphone :" width="20" height="20">
+          <a href="tel:+33353010088">03 53 01 00 88</a>
+        </li>
+      </ul>
+      <nav aria-label="Liens du pied de page">
+        <ul class="site-footer__liens">
+          <li><a href="rencontres.html">Les rencontres</a></li>
+          <li><a href="la-librairie.html">La librairie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+      <p class="site-footer__copyright"><small>© 2027 Marque-Page</small></p>
+    </footer>
+  </body>
+</html>

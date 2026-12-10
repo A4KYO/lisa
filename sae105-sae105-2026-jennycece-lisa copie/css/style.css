@@ -55,28 +55,28 @@
 
 @font-face {
   font-family: "Work Sans";
-  src: url("../assets/fonts/work-sans-latin-400-normal.woff2") format("woff2");
+  src: url("../medias/fonts/work-sans-latin-400-normal.woff2") format("woff2");
   font-weight: 400;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Work Sans";
-  src: url("../assets/fonts/work-sans-latin-700-normal.woff2") format("woff2");
+  src: url("../medias/fonts/work-sans-latin-700-normal.woff2") format("woff2");
   font-weight: 700;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Rubik";
-  src: url("../assets/fonts/rubik-latin-600-normal.woff2") format("woff2");
+  src: url("../medias/fonts/rubik-latin-600-normal.woff2") format("woff2");
   font-weight: 600;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Rubik";
-  src: url("../assets/fonts/rubik-latin-800-normal.woff2") format("woff2");
+  src: url("../medias/fonts/rubik-latin-800-normal.woff2") format("woff2");
   font-weight: 800;
   font-display: swap;
 }
@@ -673,7 +673,7 @@ html:has(.menu:popover-open) {
 
 .champ--recherche input {
   padding: var(--space-2) 14px var(--space-2) 48px;
-  background: var(--surface-champ) url("../assets/icons/recherche.svg") 14px center / 24px no-repeat;
+  background: var(--surface-champ) url("../medias/icons/recherche.svg") 14px center / 24px no-repeat;
 }
 
 .aide {

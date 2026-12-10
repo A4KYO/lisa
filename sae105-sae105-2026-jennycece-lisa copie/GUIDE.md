@@ -18,9 +18,9 @@ Pour voir le site : ouvre le dossier dans VS Code, clic droit sur `index.html` p
 ## 1. Les médias, les polices et les icônes
 
 - Les photos restent dans `medias/`, telles qu'elles sont dans le kit. Le HTML pointe directement dessus, par exemple `src="medias/accroche.jpg"`. `width` et `height` gardent les proportions de chaque photo, pour réserver la place avant le chargement.
-- `assets/img/` : seulement le plan d'accès et les logos des partenaires, en SVG.
-- `assets/fonts/` : Rubik 600 et 800, Work Sans 400 et 700 en `.woff2`.
-- `assets/icons/` : les icônes Lucide, en version foncée et en version `-clair` pour les fonds sombres.
+- Le plan d'accès et les logos des partenaires sont aussi dans `medias/`, en SVG. Il n'y a plus de dossier `assets/` : tout est dans `medias/`.
+- `medias/fonts/` : Rubik 600 et 800, Work Sans 400 et 700 en `.woff2`.
+- `medias/icons/` : les icônes Lucide, en version foncée et en version `-clair` pour les fonds sombres.
 
 Commit : `Ajoute les polices et les icônes`
 
@@ -31,22 +31,22 @@ Chaque page a un vrai `<title>`, une `meta description`, la feuille de style et 
 ```html
 <header class="site-header">
   <a class="logo" href="index.html">
-    <img src="assets/icons/logo.svg" alt="" width="24" height="24">
+    <img src="medias/icons/logo.svg" alt="" width="24" height="24">
     Marque-Page
   </a>
 
   <button class="bouton-icone" type="button" popovertarget="menu">
-    <img src="assets/icons/menu.svg" alt="Menu" width="24" height="24">
+    <img src="medias/icons/menu.svg" alt="Menu" width="24" height="24">
   </button>
 
   <nav class="menu" id="menu" popover aria-label="Menu principal">
     <div class="menu__haut">
       <a class="logo" href="index.html">
-        <img src="assets/icons/logo-clair.svg" alt="" width="24" height="24">
+        <img src="medias/icons/logo-clair.svg" alt="" width="24" height="24">
         Marque-Page
       </a>
       <button class="bouton-icone" type="button" popovertarget="menu" popovertargetaction="hide" autofocus>
-        <img src="assets/icons/fermer-clair.svg" alt="Fermer le menu" width="24" height="24">
+        <img src="medias/icons/fermer-clair.svg" alt="Fermer le menu" width="24" height="24">
       </button>
     </div>
     <ul class="menu__liste">
@@ -191,7 +191,7 @@ Commit : `Ajoute la lightbox et le carrousel en JavaScript`
 
 ## 7. Ce qui reste à faire toi-même
 
-1. **Vidéo** de `la-librairie.html` : trouve-la sur Pexels (recherche « bookstore reading event »), avec les sous-titres déjà dans l'image, et mets-la dans `assets/video/rencontre.mp4`. Note son auteur dans `mentions-legales.html` à la place de `[auteur, Pexels]`.
+1. **Vidéo** de `la-librairie.html` : trouve-la sur Pexels (recherche « bookstore reading event »), avec les sous-titres déjà dans l'image, et mets-la dans `medias/rencontre.mp4`. Note son auteur dans `mentions-legales.html` à la place de `[auteur, Pexels]`.
 2. **README.md** : ajoute l'URL du site après la mise en ligne.
 3. **NOTES.md** : remplis chaque section, et dans « L'IA » note que tu t'es fait aider par Claude et ce que tu as corrigé.
 4. **Mise en ligne** : les fichiers sont dans le sous-dossier `sae105-sae105-2026-jennycece-lisa copie`. Pour GitHub Pages, le plus simple est de les remonter à la racine du dépôt.

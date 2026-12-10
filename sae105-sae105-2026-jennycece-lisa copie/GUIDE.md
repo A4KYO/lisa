@@ -17,16 +17,12 @@ Pour voir le site : ouvre le dossier dans VS Code, clic droit sur `index.html` p
 
 ## 1. Les médias, les polices et les icônes
 
-- `assets/img/` : les photos de `medias/` converties en `.png` et recadrées à l'export (640 × 360 pour les cartes, 320 × 320 pour les galeries, 1280 px pour la version agrandie). Exemple sur Mac :
-
-```bash
-sips -s format png --resampleWidth 640 medias/accroche.jpg --out assets/img/accroche.png
-```
-
+- Les photos restent dans `medias/`, telles qu'elles sont dans le kit. Le HTML pointe directement dessus, par exemple `src="medias/accroche.jpg"`. `width` et `height` gardent les proportions de chaque photo, pour réserver la place avant le chargement.
+- `assets/img/` : seulement le plan d'accès et les logos des partenaires, en SVG.
 - `assets/fonts/` : Rubik 600 et 800, Work Sans 400 et 700 en `.woff2`.
 - `assets/icons/` : les icônes Lucide, en version foncée et en version `-clair` pour les fonds sombres.
 
-Commit : `Ajoute les polices, les icônes et les images optimisées`
+Commit : `Ajoute les polices et les icônes`
 
 ## 2. Le `<head>` et l'en-tête avec le menu
 

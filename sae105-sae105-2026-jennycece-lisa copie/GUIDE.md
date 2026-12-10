@@ -17,10 +17,10 @@ Pour voir le site : ouvre le dossier dans VS Code, clic droit sur `index.html` p
 
 ## 1. Les médias, les polices et les icônes
 
-- `assets/img/` : les photos de `medias/` converties en `.avif` et recadrées à l'export (640 × 360 pour les cartes, 320 × 320 pour les galeries, 1280 px pour la version agrandie). Exemple sur Mac :
+- `assets/img/` : les photos de `medias/` converties en `.png` et recadrées à l'export (640 × 360 pour les cartes, 320 × 320 pour les galeries, 1280 px pour la version agrandie). Exemple sur Mac :
 
 ```bash
-sips -s format avif --resampleWidth 640 medias/accroche.jpg --out assets/img/accroche.avif
+sips -s format png --resampleWidth 640 medias/accroche.jpg --out assets/img/accroche.png
 ```
 
 - `assets/fonts/` : Rubik 600 et 800, Work Sans 400 et 700 en `.woff2`.
